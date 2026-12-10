@@ -5,20 +5,20 @@
 class Insights < Formula
   desc "Command Line utility for Fairwinds Insights"
   homepage ""
-  version "3.2.5"
+  version "3.2.6"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/FairwindsOps/insights-cli/releases/download/v3.2.5/insights-cli_3.2.5_darwin_amd64.tar.gz"
-      sha256 "858763bc5dec7b35cc3674cb0112d4c0c36fa788431bdc455549536e1e32f018"
+      url "https://github.com/FairwindsOps/insights-cli/releases/download/v3.2.6/insights-cli_3.2.6_darwin_amd64.tar.gz"
+      sha256 "70c82e69552548ac9325c77ec565716486940fd0b86fbf15edb2899a0df86cdd"
 
       define_method(:install) do
         bin.install "insights-cli"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/FairwindsOps/insights-cli/releases/download/v3.2.5/insights-cli_3.2.5_darwin_arm64.tar.gz"
-      sha256 "b741a43b2ac26fde9b28426f93e4c29b5c60e92d5326f5c46de8e7d1eb0918ba"
+      url "https://github.com/FairwindsOps/insights-cli/releases/download/v3.2.6/insights-cli_3.2.6_darwin_arm64.tar.gz"
+      sha256 "2d5c786bdbafecd269f274cb980b412111b93988e8d6b54f45c37d9f0ce9fd58"
 
       define_method(:install) do
         bin.install "insights-cli"
@@ -28,22 +28,22 @@ class Insights < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/FairwindsOps/insights-cli/releases/download/v3.2.5/insights-cli_3.2.5_linux_amd64.tar.gz"
-      sha256 "06436dac7813401771a76acce787fd7ebd814054ceff36cbb556d7d6d964e78b"
+      url "https://github.com/FairwindsOps/insights-cli/releases/download/v3.2.6/insights-cli_3.2.6_linux_amd64.tar.gz"
+      sha256 "f4edad66271a99b9b44bdabb52a4201584c1577beff7d90bfc2534e082b845fd"
       define_method(:install) do
         bin.install "insights-cli"
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/FairwindsOps/insights-cli/releases/download/v3.2.5/insights-cli_3.2.5_linux_armv6.tar.gz"
-      sha256 "cb3c0929c165c0970a28f3adc28dfd09c4cc6efa26850de667615179f9492313"
+      url "https://github.com/FairwindsOps/insights-cli/releases/download/v3.2.6/insights-cli_3.2.6_linux_armv6.tar.gz"
+      sha256 "4d779ba771aba4acd4948184aab69d55a236dc90e9251e6ca1e8b752e941f921"
       define_method(:install) do
         bin.install "insights-cli"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/FairwindsOps/insights-cli/releases/download/v3.2.5/insights-cli_3.2.5_linux_arm64.tar.gz"
-      sha256 "e71ffe5ea2f5fd2409537d4dab9ca6e00323365bd6a14d964770d2a7556c31ba"
+      url "https://github.com/FairwindsOps/insights-cli/releases/download/v3.2.6/insights-cli_3.2.6_linux_arm64.tar.gz"
+      sha256 "034c7d13aedaffee662a9e6bc174418cdd72096f72ff60507ec17f62e590f7d7"
       define_method(:install) do
         bin.install "insights-cli"
       end
