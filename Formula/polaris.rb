@@ -5,20 +5,20 @@
 class Polaris < Formula
   desc "Open Source Best Practices for Kubernetes"
   homepage ""
-  version "10.2.7"
+  version "10.2.8"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/FairwindsOps/polaris/releases/download/v10.2.7/polaris_10.2.7_darwin_amd64.tar.gz"
-      sha256 "8c09080c13f376fe193f1174cd078c22b00dc66385601b394b817f445a6f99cb"
+      url "https://github.com/FairwindsOps/polaris/releases/download/v10.2.8/polaris_10.2.8_darwin_amd64.tar.gz"
+      sha256 "5631d33efb3e8d4e21d60c802ed66a809a8b6a046ee8c3d5eed74120c51d7d1f"
 
       define_method(:install) do
         bin.install "polaris"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/FairwindsOps/polaris/releases/download/v10.2.7/polaris_10.2.7_darwin_arm64.tar.gz"
-      sha256 "f528fc33ee94e40382837f983c218a985ba94955ca0453fc72c38ffc0c9cb445"
+      url "https://github.com/FairwindsOps/polaris/releases/download/v10.2.8/polaris_10.2.8_darwin_arm64.tar.gz"
+      sha256 "aa5d80fd8acf436657316ef4468a6956ba9bd44042aef71181555ed75198a5cd"
 
       define_method(:install) do
         bin.install "polaris"
@@ -28,22 +28,22 @@ class Polaris < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/FairwindsOps/polaris/releases/download/v10.2.7/polaris_10.2.7_linux_amd64.tar.gz"
-      sha256 "ff861fcadb56563dbe7524835384bb4c5813c913ffa3fbe081e4fd1b6037fe81"
+      url "https://github.com/FairwindsOps/polaris/releases/download/v10.2.8/polaris_10.2.8_linux_amd64.tar.gz"
+      sha256 "a7770afb70a7993c18aed0df75dbc39520c643bb57d38df5182534cf3d202b35"
       define_method(:install) do
         bin.install "polaris"
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/FairwindsOps/polaris/releases/download/v10.2.7/polaris_10.2.7_linux_armv6.tar.gz"
-      sha256 "598d4e591c6366d77768d59cdc0342924d03b7345ba8b279ced9c35b6a9fbb0c"
+      url "https://github.com/FairwindsOps/polaris/releases/download/v10.2.8/polaris_10.2.8_linux_armv6.tar.gz"
+      sha256 "fdd3d3d213c0c4bb594a30897ba8c81d714f12380d32c943d434d69205e6e482"
       define_method(:install) do
         bin.install "polaris"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/FairwindsOps/polaris/releases/download/v10.2.7/polaris_10.2.7_linux_arm64.tar.gz"
-      sha256 "8ea41fc82399d19e784155cec5962d2924ba0b2aee3f929d9a515548b916571e"
+      url "https://github.com/FairwindsOps/polaris/releases/download/v10.2.8/polaris_10.2.8_linux_arm64.tar.gz"
+      sha256 "e1f714fa60565abfcf6bb1327e7c19e5dcb4e9f0e50ea37f939dd1945eceda83"
       define_method(:install) do
         bin.install "polaris"
       end
