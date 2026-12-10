@@ -5,20 +5,20 @@
 class Goldilocks < Formula
   desc "Kubernetes workload resource usage analysis"
   homepage ""
-  version "4.16.5"
+  version "4.16.6"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/FairwindsOps/goldilocks/releases/download/v4.16.5/goldilocks_4.16.5_darwin_amd64.tar.gz"
-      sha256 "823217206076119d3e9ec0d0bc60c8bc52cc9e3509d52163ab7c32386c6c0671"
+      url "https://github.com/FairwindsOps/goldilocks/releases/download/v4.16.6/goldilocks_4.16.6_darwin_amd64.tar.gz"
+      sha256 "955b887049be26e40f52d41c9ff186322dd5ce4d46e8943f43381744e7e1f578"
 
       define_method(:install) do
         bin.install "goldilocks"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/FairwindsOps/goldilocks/releases/download/v4.16.5/goldilocks_4.16.5_darwin_arm64.tar.gz"
-      sha256 "2187fd3e81011f66f7f07d6fc893b4d56b44be2def8f97a05c14acd74831507f"
+      url "https://github.com/FairwindsOps/goldilocks/releases/download/v4.16.6/goldilocks_4.16.6_darwin_arm64.tar.gz"
+      sha256 "74892f35664beb7bd243831a512942070bf850d156906b6d934d2b25d9c0a2ab"
 
       define_method(:install) do
         bin.install "goldilocks"
@@ -28,22 +28,22 @@ class Goldilocks < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/FairwindsOps/goldilocks/releases/download/v4.16.5/goldilocks_4.16.5_linux_amd64.tar.gz"
-      sha256 "2e57b7c5cbfaa1e913ae016542debe56e0e6193825366c068c1704727d80fff2"
+      url "https://github.com/FairwindsOps/goldilocks/releases/download/v4.16.6/goldilocks_4.16.6_linux_amd64.tar.gz"
+      sha256 "3dc4db83dc84a482c7f6e69d64a13c43441536860ddaf89a7687363d7648c663"
       define_method(:install) do
         bin.install "goldilocks"
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/FairwindsOps/goldilocks/releases/download/v4.16.5/goldilocks_4.16.5_linux_armv6.tar.gz"
-      sha256 "032c3ce599ef848a025703c8d985916fca31ea110e00dd683fbe020530b0c690"
+      url "https://github.com/FairwindsOps/goldilocks/releases/download/v4.16.6/goldilocks_4.16.6_linux_armv6.tar.gz"
+      sha256 "86fd69508bebcbd9ba5941ec2bf2785f3d1187578dc0c68d8e8ab36405f737a1"
       define_method(:install) do
         bin.install "goldilocks"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/FairwindsOps/goldilocks/releases/download/v4.16.5/goldilocks_4.16.5_linux_arm64.tar.gz"
-      sha256 "3a617065316374836306c162ae194ff8f928caf31b0f8008d23585be92dd8293"
+      url "https://github.com/FairwindsOps/goldilocks/releases/download/v4.16.6/goldilocks_4.16.6_linux_arm64.tar.gz"
+      sha256 "df1ae2f5b4b1b61a04648b40e5ff0a09467878326e5de50f021514cddeed7d1c"
       define_method(:install) do
         bin.install "goldilocks"
       end
