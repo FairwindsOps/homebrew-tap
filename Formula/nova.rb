@@ -5,20 +5,20 @@
 class Nova < Formula
   desc "Check installed Helm charts for updates"
   homepage ""
-  version "3.12.4"
+  version "3.12.5"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/FairwindsOps/nova/releases/download/v3.12.4/nova_3.12.4_darwin_amd64.tar.gz"
-      sha256 "bea9741248b8e477576e159d4997a957c378241b02558c4dfe88e03b9aa6e17b"
+      url "https://github.com/FairwindsOps/nova/releases/download/v3.12.5/nova_3.12.5_darwin_amd64.tar.gz"
+      sha256 "3430c417ec7007debd3ebfa4a5e48683c5e32e8f65d4ee5b390cd66bbada5928"
 
       define_method(:install) do
         bin.install "nova"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/FairwindsOps/nova/releases/download/v3.12.4/nova_3.12.4_darwin_arm64.tar.gz"
-      sha256 "044fc3046eed8965a9dcf473baac742299d46488317dbbaa6d231bb489666fb2"
+      url "https://github.com/FairwindsOps/nova/releases/download/v3.12.5/nova_3.12.5_darwin_arm64.tar.gz"
+      sha256 "df3f72d5d26b5aa224c36a2a9cabab9bd89e3acf05c86425e5870b5e595c5b65"
 
       define_method(:install) do
         bin.install "nova"
@@ -28,22 +28,22 @@ class Nova < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/FairwindsOps/nova/releases/download/v3.12.4/nova_3.12.4_linux_amd64.tar.gz"
-      sha256 "3aec44b41a79b8984db7cef4db587d13fdcb3483fced79cb7c2cd8b34f2521da"
+      url "https://github.com/FairwindsOps/nova/releases/download/v3.12.5/nova_3.12.5_linux_amd64.tar.gz"
+      sha256 "4c2e12e3d15117383264fed50d093a93139d04e7898f9271aa4bbed3ac20b6df"
       define_method(:install) do
         bin.install "nova"
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/FairwindsOps/nova/releases/download/v3.12.4/nova_3.12.4_linux_armv6.tar.gz"
-      sha256 "978e3312b27416f6d9b3f0db6f5b41756f5010a9eee5e98af8c5349345dce587"
+      url "https://github.com/FairwindsOps/nova/releases/download/v3.12.5/nova_3.12.5_linux_armv6.tar.gz"
+      sha256 "a38dad9b1cc48261430c71992c7eede90a099a93429f75fbb2a595f559ccc597"
       define_method(:install) do
         bin.install "nova"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/FairwindsOps/nova/releases/download/v3.12.4/nova_3.12.4_linux_arm64.tar.gz"
-      sha256 "aa703a188eed38bb6bfd202bdd37f4ed17a8d3813a1e833ae7856c73f7716647"
+      url "https://github.com/FairwindsOps/nova/releases/download/v3.12.5/nova_3.12.5_linux_arm64.tar.gz"
+      sha256 "cdc2b2681ba32eee56abdb2f069400cb6ca8ead162ec85b07da07cd1865ccc8f"
       define_method(:install) do
         bin.install "nova"
       end
